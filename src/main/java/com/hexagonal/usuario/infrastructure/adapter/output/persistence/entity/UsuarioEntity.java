@@ -1,0 +1,30 @@
+package com.hexagonal.usuario.infrastructure.adapter.output.persistence.entity;
+
+import jakarta.persistence.*;
+import lombok.*;
+
+@Entity
+@Table(name = "usuarios")
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
+@Builder
+public class UsuarioEntity {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
+
+    private String username;
+
+    private String password;
+
+    @ManyToOne
+    @JoinColumn(name = "rol_id")
+    private RolEntity rol;
+
+    @ManyToOne
+    @JoinColumn(name = "estado_id")
+    private EstadoEntity estado;
+}
