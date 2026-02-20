@@ -1,4 +1,4 @@
-package com.hexagonal.usuario.infrastructure.adapter.output.persistence.entity;
+package com.hexagonal.usuario.infrastructure.persistence.entity;
 
 
 import jakarta.persistence.*;

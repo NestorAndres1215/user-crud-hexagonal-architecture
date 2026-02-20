@@ -1,6 +1,6 @@
-package com.hexagonal.usuario.infrastructure.adapter.output.persistence.repository;
+package com.hexagonal.usuario.infrastructure.persistence.repository;
 
-import com.hexagonal.usuario.infrastructure.adapter.output.persistence.entity.UsuarioEntity;
+import com.hexagonal.usuario.infrastructure.persistence.entity.UsuarioEntity;
 import org.springframework.data.jpa.repository.JpaRepository;
 import java.util.Optional;
 

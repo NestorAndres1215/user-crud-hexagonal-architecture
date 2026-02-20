@@ -1,10 +1,10 @@
-package com.hexagonal.usuario.infrastructure.adapter.output.persistence.adapter;
+package com.hexagonal.usuario.infrastructure.persistence.adapter;
 
 import com.hexagonal.usuario.domain.model.Usuario;
 import com.hexagonal.usuario.domain.port.output.UsuarioRepositoryPort;
-import com.hexagonal.usuario.infrastructure.adapter.output.persistence.entity.UsuarioEntity;
-import com.hexagonal.usuario.infrastructure.adapter.output.persistence.mapper.UsuarioPersistenceMapper;
-import com.hexagonal.usuario.infrastructure.adapter.output.persistence.repository.JpaUsuarioRepository;
+import com.hexagonal.usuario.infrastructure.persistence.entity.UsuarioEntity;
+import com.hexagonal.usuario.infrastructure.persistence.mapper.UsuarioPersistenceMapper;
+import com.hexagonal.usuario.infrastructure.persistence.repository.JpaUsuarioRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Component;
 

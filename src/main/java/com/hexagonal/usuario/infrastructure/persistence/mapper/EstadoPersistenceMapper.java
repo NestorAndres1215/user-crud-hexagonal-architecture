@@ -1,7 +1,7 @@
-package com.hexagonal.usuario.infrastructure.adapter.output.persistence.mapper;
+package com.hexagonal.usuario.infrastructure.persistence.mapper;
 
 import com.hexagonal.usuario.domain.model.Estado;
-import com.hexagonal.usuario.infrastructure.adapter.output.persistence.entity.EstadoEntity;
+import com.hexagonal.usuario.infrastructure.persistence.entity.EstadoEntity;
 import org.springframework.stereotype.Component;
 
 @Component

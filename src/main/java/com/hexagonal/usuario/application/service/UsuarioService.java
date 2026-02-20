@@ -30,7 +30,7 @@ public class UsuarioService implements
     @Override
     public Usuario ejecutar(Usuario usuario) {
 
-        // Validar que username no exista
+
         usuarioRepository.findByUsername(usuario.getUsername())
                 .ifPresent(u -> {
                     throw new ResourceNotFoundException("El username ya existe");

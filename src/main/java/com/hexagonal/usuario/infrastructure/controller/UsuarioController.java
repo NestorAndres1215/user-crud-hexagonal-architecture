@@ -1,4 +1,4 @@
-package com.hexagonal.usuario.infrastructure.adapter.input.controller;
+package com.hexagonal.usuario.infrastructure.controller;
 
 
 import com.hexagonal.usuario.application.dto.usuario.CrearUsuarioRequest;

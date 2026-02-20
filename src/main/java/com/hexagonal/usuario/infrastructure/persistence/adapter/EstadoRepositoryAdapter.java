@@ -1,13 +1,12 @@
-package com.hexagonal.usuario.infrastructure.adapter.output.persistence.adapter;
+package com.hexagonal.usuario.infrastructure.persistence.adapter;
 
 import com.hexagonal.usuario.domain.model.Estado;
 import com.hexagonal.usuario.domain.port.output.EstadoRepositoryPort;
-import com.hexagonal.usuario.infrastructure.adapter.output.persistence.mapper.EstadoPersistenceMapper;
-import com.hexagonal.usuario.infrastructure.adapter.output.persistence.repository.JpaEstadoRepository;
+import com.hexagonal.usuario.infrastructure.persistence.mapper.EstadoPersistenceMapper;
+import com.hexagonal.usuario.infrastructure.persistence.repository.JpaEstadoRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Component;
 
-import java.util.List;
 import java.util.Optional;
 
 @Component
